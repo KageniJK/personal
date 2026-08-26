@@ -1,32 +1,79 @@
 <!DOCTYPE html>
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="styles/bootstrap.css">
+  <title>James Kageni</title>
+  <!-- <link rel="stylesheet" href="styles/bootstrap.css"> -->
   <link rel="stylesheet" href="styles/styles.css">
   <link href="https://fonts.googleapis.com/css?family=Acme|Play|Quicksand" rel="stylesheet">
-  <script src="https://kit.fontawesome.com/e90ec19e76.js" crossorigin="anonymous"></script>  
+  <script src="https://kit.fontawesome.com/e90ec19e76.js" crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
   <link rel="stylesheet" href="https://cloudflare.com" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <title>James Kageni</title>
 </head>
 
 <body>
-    <div class="container wrapper">
-        <h1 class="text-center">James 'Qagz' Kageni</h1>
-        <h3 class="text-center">Cars, Chords, Code</h3>
-        <!-- <h6 class="text-center">Code for the eyes, Chords for the heart, Cars for the soul</h6> -->
+  <div class="container">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"></script>
+    <header>
+      <h1 class="text-center">James 'Qagz' Kageni</h1>
+      <h3 class="text-center">Code, Chords & Cars</h3>
+      <!-- <h6 class="text-center">Code for the eyes, Chords for the heart, Cars for the soul</h6> -->
+    </header>
+    <div id="mainCarousel" class="carousel slide carousel-fade">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="pictures/waterfront.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Code</h5>
+            <p>Code project</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="pictures/relaxation.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Chords</h5>
+            <p>Chords project</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="pictures/dreams.jpg" class="d-block w-100" alt="...">
+          <div class="carousel-caption d-none d-md-block">
+            <h5>Cars</h5>
+            <p>Cars project</p>
+          </div>
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
+  </div>
 
-    <div class="container" id="body">
+  <!-- this is the footer with socials and other links. -->
 
-    </div>
-
-    <div class="container" id="footer">
-       <a href="https://www.instagram.com/qagz_the_original/" target="_blank" rel="noopener noreferrer">
-         <i class="fa-brands fa-square-instagram">Instagram</i>
-       </a>
-       <a href="https://github.com/kagenijk" target="_blank" rel="noopener noreferrer">
-         <i class="fa-brands fa-square-github">GitHub</i>
-       </a>
-    </div>
+  <footer class="text-center" id="footing">
+    <a href="https://www.instagram.com/qagz_the_original/" target="_blank" rel="noopener noreferrer" class="nonBlue">
+      <i class="fa-brands fa-square-instagram fa-lg">Instagram</i>
+    </a>
+    <a href="https://github.com/kagenijk" target="_blank" rel="noopener noreferrer" class="nonBlue">
+      <i class="fa-brands fa-square-github fa-lg">GitHub</i>
+    </a>
+  </footer>
 </body>
